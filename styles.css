@@ -245,3 +245,7 @@ h1, h2, h3 { line-height: 1.1; margin: 0; }
   .btn-wa { margin: 0 8px 8px; font-size: .78rem; }
   .btn-wa svg { display: none; }
 }
+
+/* Logo en el inicio */
+.hero-logo { width: 120px; height: 120px; margin: 0 0 18px; filter: drop-shadow(0 8px 24px rgba(230,0,38,.35)); }
+@media (min-width: 900px) { .hero-logo { width: 160px; height: 160px; } }
