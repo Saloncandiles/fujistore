@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuji Store | Producto sellado y cartas TCG en Tepic</title>
+  <meta name="claude:search" content="Sitio web de catálogo para una tienda de cartas coleccionables TCG en Tepic. Muestra productos en tarjetas con precio en MXN, estado de stock, filtros y buscador, y botones para pedir por WhatsApp. Diseño oscuro con bordes holográficos.">
+  <meta name="description" content="Fuji Store: Elite Trainer Box, booster bundles, colecciones y cartas sueltas de TCG en Tepic, Nayarit. Producto original y sellado, precios en MXN. Pide por WhatsApp.">
+  <meta name="keywords" content="TCG Tepic, cartas coleccionables Tepic, booster box, ETB, booster bundle, cartas sueltas, Nayarit">
+  <meta name="theme-color" content="#0b1026">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Dirección pública de la página -->
+  <link rel="canonical" href="https://fujistore.netlify.app/">
+
+  <!-- Vista previa al compartir en WhatsApp / Facebook (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Fuji Store">
+  <meta property="og:title" content="Fuji Store · Producto TCG en Tepic">
+  <meta property="og:description" content="ETB, booster bundles, colecciones y cartas sueltas. 100% original y sellado. Pide por WhatsApp.">
+  <meta property="og:url" content="https://fujistore.netlify.app/">
+  <meta property="og:image" content="https://fujistore.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#inicio" class="brand" aria-label="Fuji Store, inicio">
+      <img src="favicon.svg" alt="" width="34" height="34">
+      <span>FUJI<b>STORE</b></span>
+    </a>
+    <nav class="topnav">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como-comprar">Cómo comprar</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INICIO / BANNER -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="card-deco c1"></span>
+        <span class="card-deco c2"></span>
+        <span class="card-deco c3"></span>
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow">★ Tienda de TCG en Tepic</p>
+        <h1>Fuji <span class="holo-text">Store</span></h1>
+        <p class="lead">Producto sellado y cartas sueltas para coleccionistas y jugadores. Precios en pesos y pedidos directo por WhatsApp.</p>
+        <div class="hero-cta">
+          <a href="#catalogo" class="btn btn-primary">Ver catálogo</a>
+          <a href="#" class="btn btn-ghost js-wa-general">Escríbenos</a>
+        </div>
+        <ul class="hero-badges">
+          <li>✅ 100% original y sellado</li>
+          <li>📍 Entrega en local en Tepic</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="section">
+      <div class="section-head">
+        <h2>Catálogo</h2>
+        <p class="muted" id="contador">Cargando productos…</p>
+      </div>
+
+      <div class="filters">
+        <label class="search">
+          <span class="sr-only">Buscar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+          <input type="search" id="buscar" placeholder="Buscar producto, set…" autocomplete="off">
+        </label>
+
+        <div class="selects">
+          <label>
+            <span class="sr-only">Tipo</span>
+            <select id="filtro-tipo"><option value="">Todos los tipos</option></select>
+          </label>
+          <label>
+            <span class="sr-only">Set / expansión</span>
+            <select id="filtro-set"><option value="">Todos los sets</option></select>
+          </label>
+        </div>
+
+        <div class="chips" id="filtro-estado" role="group" aria-label="Disponibilidad">
+          <button class="chip is-active" data-estado="">Todos</button>
+          <button class="chip" data-estado="Disponible">Disponible</button>
+          <button class="chip" data-estado="Últimas piezas">Últimas piezas</button>
+          <button class="chip" data-estado="Agotado">Agotado</button>
+        </div>
+      </div>
+
+      <div id="grid" class="grid" aria-live="polite"></div>
+      <div id="vacio" class="empty" hidden>
+        <p>No encontramos productos con esos filtros.</p>
+        <button class="btn btn-ghost" id="limpiar">Limpiar filtros</button>
+      </div>
+    </section>
+
+    <!-- CÓMO COMPRAR -->
+    <section id="como-comprar" class="section">
+      <div class="section-head"><h2>Cómo comprar</h2></div>
+      <ol class="steps">
+        <li>
+          <span class="step-n">1</span>
+          <h3>Elige y escríbenos</h3>
+          <p>Toca <b>“Pedir por WhatsApp”</b> en el producto. Se abre el chat con el mensaje listo; solo envíalo.</p>
+        </li>
+        <li>
+          <span class="step-n">2</span>
+          <h3>Confirmamos y pagas</h3>
+          <p>Te confirmamos existencia y total. Pagas por <b>transferencia o efectivo</b> al recoger tu producto.</p>
+        </li>
+        <li>
+          <span class="step-n">3</span>
+          <h3>Recoges en el local</h3>
+          <p id="txt-entrega">Entrega en nuestro local físico en Tepic. Acordamos día y hora por WhatsApp.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="section-head"><h2>Preguntas frecuentes</h2></div>
+      <div class="faq">
+        <details>
+          <summary>¿El producto es original?</summary>
+          <p>Sí. Todo el producto sellado es original y se entrega sellado de fábrica. Si tienes dudas, pídenos fotos o video antes de pagar.</p>
+        </details>
+        <details>
+          <summary>¿Dónde entregan?</summary>
+          <p>Entregamos en nuestro local físico en Tepic. Escríbenos por WhatsApp para darte la ubicación y el horario.</p>
+        </details>
+        <details>
+          <summary>¿En qué estado están las cartas sueltas?</summary>
+          <p>Indicamos el estado en cada carta (Near Mint, Lightly Played, etc.). Se entregan con funda y toploader.</p>
+        </details>
+        <details>
+          <summary>¿Los precios pueden cambiar?</summary>
+          <p>Sí. Los precios de TCG cambian con el mercado. El precio final es el que te confirmamos por WhatsApp.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="favicon.svg" alt="" width="30" height="30">
+      <span>FUJI<b>STORE</b></span>
+    </div>
+    <p class="muted" id="txt-ciudad">Tepic, Nayarit</p>
+    <div class="socials" id="redes"></div>
+    <p class="disclaimer">Tienda independiente, no afiliada a Nintendo, The Pokémon Company ni Creatures.</p>
+    <p class="muted small">© <span id="anio"></span> Fuji Store</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="wa-float js-wa-general" aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.4-.2-.7-.3z"/></svg>
+  </a>
+
+</body>
+</html>

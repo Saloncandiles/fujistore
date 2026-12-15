@@ -1,0 +1,79 @@
+[
+  {
+    "id": "HH-01",
+    "nombre": "Unova Heavy Hitters Premium Collection",
+    "tipo": "Colección Premium",
+    "set": "Unova Heavy Hitters",
+    "idioma": "Inglés",
+    "precio": 1849,
+    "estado": "Disponible",
+    "imagen": "unova-heavy-hitters-premium-collection.jpg",
+    "nota": "100% original y sellado"
+  },
+  {
+    "id": "DR-ETB-01",
+    "nombre": "Delta Reign Elite Trainer Box",
+    "tipo": "ETB",
+    "set": "Delta Reign",
+    "idioma": "Inglés",
+    "precio": 1299,
+    "estado": "Disponible",
+    "imagen": "delta-reign-etb.jpg",
+    "nota": "100% original y sellado"
+  },
+  {
+    "id": "DR-BB-01",
+    "nombre": "Delta Reign Booster Bundle",
+    "tipo": "Booster Bundle",
+    "set": "Delta Reign",
+    "idioma": "Inglés",
+    "precio": 699,
+    "estado": "Disponible",
+    "imagen": "delta-reign-booster-bundle.jpg",
+    "nota": "100% original y sellado"
+  },
+  {
+    "id": "C-MEW-152",
+    "nombre": "Mew ex – Special Illustration Rare 152/128",
+    "tipo": "Carta suelta",
+    "set": "30th Celebration",
+    "idioma": "Inglés",
+    "precio": 1400,
+    "estado": "Disponible",
+    "imagen": "carta-mew-ex-sir-30th.jpg",
+    "nota": "Special Illustration Rare"
+  },
+  {
+    "id": "C-KEC-117",
+    "nombre": "Kecleon – Illustration Rare 117/103",
+    "tipo": "Carta suelta",
+    "set": "Delta Reign",
+    "idioma": "Inglés",
+    "precio": 405,
+    "estado": "Disponible",
+    "imagen": "carta-kecleon-ir-delta-reign.jpg",
+    "nota": "Illustration Rare"
+  },
+  {
+    "id": "C-DIT-106",
+    "nombre": "Ditto – Promo 106 (30th Celebration)",
+    "tipo": "Carta suelta",
+    "set": "Mega Evolution Promos",
+    "idioma": "Inglés",
+    "precio": 280,
+    "estado": "Disponible",
+    "imagen": "carta-ditto-promo-106.jpg",
+    "nota": "Promo"
+  },
+  {
+    "id": "C-SPR-105",
+    "nombre": "Sprigatito – Illustration Rare 105/103",
+    "tipo": "Carta suelta",
+    "set": "Delta Reign",
+    "idioma": "Inglés",
+    "precio": 165,
+    "estado": "Disponible",
+    "imagen": "carta-sprigatito-ir-delta-reign.jpg",
+    "nota": "Illustration Rare"
+  }
+]
